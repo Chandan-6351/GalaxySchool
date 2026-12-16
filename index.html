@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Galaxy School | Galaxy Army International School, Surat</title>
+    <meta name="description" content="The Galaxy School (Galaxy Army International School) at Karmyogi - 2, Pandesara, Surat. Admissions Open 2026-2027 from Nursery / Balvatika to Std. 12th in English & Hindi Medium.">
+
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        galaxy: {
+                            teal: '#005b7f',
+                            tealDark: '#004561',
+                            orange: '#f15a24',
+                            red: '#d9232e',
+                            yellow: '#f9b218',
+                            green: '#009245',
+                            charcoal: '#1e293b',
+                            lightBg: '#f8fafc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS Fallbacks & Smooth Animations -->
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #1e293b;
+            background-color: #ffffff;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #005b7f;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f15a24;
+        }
+        /* Marquee Ticker Animation */
+        @keyframes tickerScroll {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 32s linear infinite;
+        }
+        .ticker-track:hover {
+            animation-play-state: paused;
+        }
+        /* Subtle Float Animation */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: gentleFloat 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-[#f15a24] selection:text-white overflow-x-hidden">
+
+    <!-- ==================== 1. TOP ANNOUNCEMENT & NOTICE TICKER BAR ==================== -->
+    <div class="bg-[#005b7f] text-white text-xs sm:text-sm border-b border-white/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col lg:flex-row items-center justify-between gap-2">
+            <!-- Live Ticker -->
+            <div class="flex items-center gap-2.5 w-full lg:w-3/5 overflow-hidden">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f9b218] text-slate-900 font-extrabold text-[11px] uppercase tracking-wider flex-shrink-0 shadow-xs">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                    Notice
+                </span>
+                <div class="overflow-hidden whitespace-nowrap flex-1">
+                    <div id="top-notice-ticker" class="ticker-track font-medium text-white/95">
+                        <!-- Dynamically populated by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Contact Info -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-end gap-4 text-xs font-medium text-white/95 flex-shrink-0">
+                <a id="top-phone-link" href="tel:+917802017654" class="inline-flex items-center gap-1.5 hover:text-[#f9b218] transition">
+                    <svg class="w-3.5 h-3.5 text-[#f9b218]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span id="top-phone-text">+91 7802017654</span>
+                </a>
+                <span class="text-white/30 hidden sm:inline">|</span>
+                <a id="top-email-link" href="mailto:galaxyarmyschool@gmail.com" class="inline-flex items-center gap-1.5 hover:text-[#f9b218] transition">
+                    <svg class="w-3.5 h-3.5 text-[#f15a24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <span id="top-email-text">galaxyarmyschool@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. STICKY NAVBAR WITH EXACT INLINE SVG LOGO ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Logo (Exact Inline SVG of Galaxy Army Logo) -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl bg-white border border-slate-100 shadow-xs p-1 flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 320 250" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="The Galaxy School Logo">
+                            <defs>
+                                <radialGradient id="lotusGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#f15a24" stop-opacity="0.45"/>
+                                    <stop offset="100%" stop-color="#f9b218" stop-opacity="0"/>
+                                </radialGradient>
+                                <linearGradient id="bookPageLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#64748b"/>
+                                    <stop offset="100%" stop-color="#cbd5e1"/>
+                                </linearGradient>
+                                <linearGradient id="bookPageRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#64748b"/>
+                                    <stop offset="100%" stop-color="#cbd5e1"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Soft Orange Glow Under Lotus -->
+                            <ellipse cx="160" cy="122" rx="68" ry="13" fill="url(#lotusGlow)"/>
+                            <!-- Left Petal (Deep Red-Orange) -->
+                            <path d="M160 112 C110 110, 78 78, 84 26 C132 24, 158 55, 160 112 Z" fill="#d9381e"/>
+                            <path d="M84 26 C95 25, 105 26, 112 28 L108 46 C98 44, 88 43, 82 43 Z" fill="#a62619"/>
+                            <path d="M160 112 C136 108, 114 88, 108 46 C132 52, 152 75, 160 112 Z" fill="#ffffff"/>
+                            <!-- Right Petal (Golden Yellow) -->
+                            <path d="M160 112 C210 110, 242 78, 236 26 C188 24, 162 55, 160 112 Z" fill="#f9b218"/>
+                            <path d="M236 26 C225 25, 215 26, 208 28 L212 46 C222 44, 232 43, 238 43 Z" fill="#f15a24"/>
+                            <path d="M160 112 C184 108, 206 88, 212 46 C188 52, 168 75, 160 112 Z" fill="#ffffff"/>
+                            <!-- Center Flame Petal (Vibrant Orange & Crimson Tips) -->
+                            <path d="M160 112 C122 86, 122 36, 160 4 C198 36, 198 86, 160 112 Z" fill="#f15a24"/>
+                            <path d="M160 4 L147 18 L160 32 L173 18 Z" fill="#d9232e"/>
+                            <path d="M160 112 L145 96 L160 80 L175 96 Z" fill="#d9232e"/>
+                            <path d="M160 92 C145 74, 145 44, 160 26 C175 44, 175 74, 160 92 Z" fill="#ffffff"/>
+                            <!-- Open Book Shadow Base -->
+                            <path d="M16 175 Q90 162 140 166 Q160 184 180 166 Q230 162 304 175 L296 188 Q230 175 182 178 Q160 198 138 178 Q90 175 24 188 Z" fill="#e2e8f0"/>
+                            <!-- Open Book Pages -->
+                            <path d="M32 135 Q95 122 158 145 L158 168 Q95 152 26 168 Z" fill="url(#bookPageLeft)" stroke="#e2e8f0" stroke-width="3"/>
+                            <path d="M288 135 Q225 122 162 145 L162 168 Q225 152 294 168 Z" fill="url(#bookPageRight)" stroke="#e2e8f0" stroke-width="3"/>
+                            <!-- Page Lines -->
+                            <path d="M44 144 Q98 134 144 148" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M38 158 Q96 148 144 160" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M276 144 Q222 134 176 148" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M282 158 Q224 148 176 160" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+                            <!-- Deep Teal Blue Book Cover -->
+                            <path d="M18 174 Q92 160 140 165 Q160 185 180 165 Q228 160 302 174 C308 176, 308 186, 300 186 Q228 173 182 177 Q160 198 138 177 Q92 173 20 186 C12 186, 12 176, 18 174 Z" fill="#005b7f"/>
+                            <path d="M22 176 Q92 163 138 168" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+                            <path d="M298 176 Q228 163 182 168" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+                            <!-- Bold Split-Bar Emerald Green GALAXY Text -->
+                            <g fill="#009245">
+                                <!-- G -->
+                                <path d="M10 202 H62 V211 H22 V217 H62 V238 H10 Z M22 225 V230 H50 V225 Z"/>
+                                <!-- A -->
+                                <path d="M84 202 H108 L124 238 H110 L106 229 H86 L82 238 H68 Z M96 210 L90 221 H102 Z"/>
+                                <!-- L -->
+                                <path d="M132 202 H145 V228 H172 V238 H132 Z"/>
+                                <!-- A -->
+                                <path d="M192 202 H216 L232 238 H218 L214 229 H194 L190 238 H176 Z M204 210 L198 221 H210 Z"/>
+                                <!-- X -->
+                                <path d="M236 202 H251 L260 215 L269 202 H284 L268 220 L285 238 H270 L260 225 L250 238 H235 L252 220 Z"/>
+                                <!-- Y -->
+                                <path d="M286 202 H300 L306 213 L312 202 H320 L312 221 V238 H300 V221 Z"/>
+                            </g>
+                            <!-- White Horizontal Split Line across GALAXY -->
+                            <rect x="8" y="218" width="312" height="2.4" fill="#ffffff"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-[#005b7f] leading-tight">
+                            THE GALAXY SCHOOL
+                        </span>
+                        <span class="text-[10px] sm:text-xs font-bold text-[#009245] tracking-wider uppercase">
+                            Galaxy Army International School
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-6 font-semibold text-sm text-slate-700">
+                    <a href="#home" class="hover:text-[#f15a24] transition-colors py-1">Home</a>
+                    <a href="#about" class="hover:text-[#f15a24] transition-colors py-1">About Us</a>
+                    <a href="#services" class="hover:text-[#f15a24] transition-colors py-1">Academics &amp; Services</a>
+                    <a href="#notices" class="hover:text-[#f15a24] transition-colors py-1">Notice Board</a>
+                    <a href="#gallery" class="hover:text-[#f15a24] transition-colors py-1">Gallery</a>
+                    <a href="#admission" class="hover:text-[#f15a24] transition-colors py-1">Admission &amp; Contact</a>
+                </nav>
+
+                <!-- Desktop Action Buttons -->
+                <div class="hidden lg:flex items-center gap-2.5">
+                    <button onclick="openAdminModal()" id="nav-admin-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-slate-300 hover:border-[#005b7f] text-slate-700 hover:text-[#005b7f] font-semibold text-xs transition">
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <span id="nav-admin-label">Admin Login</span>
+                    </button>
+                    <a href="#admission" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#f15a24] hover:bg-[#d9232e] text-white font-bold text-sm shadow-md shadow-[#f15a24]/25 transition-all transform hover:-translate-y-0.5">
+                        <span>Apply Now</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="lg:hidden p-2.5 rounded-xl text-[#005b7f] hover:bg-slate-100 focus:outline-none transition">
+                    <svg id="menu-open-icon" class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    <svg id="menu-close-icon" class="w-7 h-7 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 shadow-xl">
+            <div class="flex flex-col space-y-1.5 text-base font-semibold text-slate-700">
+                <a href="#home" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">Home</a>
+                <a href="#about" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">About Us</a>
+                <a href="#services" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">Academics &amp; Services</a>
+                <a href="#notices" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">Notice Board</a>
+                <a href="#gallery" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">Photo Gallery</a>
+                <a href="#admission" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-slate-50 hover:text-[#f15a24] transition">Admission &amp; Contact</a>
+                <div class="pt-3 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <a href="#admission" class="mobile-link text-center py-3 rounded-xl bg-[#f15a24] text-white font-bold shadow">
+                        Apply Now
+                    </a>
+                    <button onclick="openDirectWhatsApp()" class="py-3 rounded-xl bg-[#009245] text-white font-bold shadow flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        WhatsApp
+                    </button>
+                    <button onclick="openAdminModal()" class="py-3 rounded-xl bg-slate-800 text-white font-bold shadow flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        Admin Panel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. HERO SECTION (HOME) ==================== -->
+    <section id="home" class="relative bg-white pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+        <!-- Decorative Brand Color Blobs -->
+        <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 rounded-full bg-[#f9b218]/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-96 h-96 rounded-full bg-[#005b7f]/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Affiliation & Location Pill -->
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 shadow-xs">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#009245] animate-ping"></span>
+                        <span class="text-xs sm:text-sm font-bold text-[#005b7f]">GSHSEB Affiliated</span>
+                        <span class="text-slate-300">|</span>
+                        <span class="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-slate-600">
+                            <svg class="w-3.5 h-3.5 text-[#d9232e]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span id="hero-location-badge">Karmyogi - 2, Pandesara, Surat</span>
+                        </span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 id="hero-headline" class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-slate-900 leading-[1.14] tracking-tight">
+                        Shaping Bright Minds &amp; <span class="text-[#005b7f]">Disciplined</span> <span class="text-[#f15a24]">Leaders</span> of Tomorrow
+                    </h1>
+
+                    <!-- Admission Highlight Box -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#005b7f]/5 via-[#f9b218]/15 to-[#f15a24]/5 border-l-4 border-[#f15a24]">
+                        <p id="hero-admission-badge" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-[#d9232e] uppercase tracking-wider mb-1">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                            Admissions Open for Academic Session 2026–2027
+                        </p>
+                        <p id="hero-subheadline" class="text-slate-700 text-sm sm:text-base leading-relaxed font-medium">
+                            <strong>Nursery, Balvatika, Junior KG, Senior KG to Class 12th</strong> — Available in both <span class="text-[#005b7f] font-bold">English Medium</span> &amp; <span class="text-[#009245] font-bold">Hindi Medium</span> at Pandesara, Surat.
+                        </p>
+                    </div>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <a href="#admission" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#f15a24] hover:bg-[#d9232e] text-white font-bold text-base shadow-lg shadow-[#f15a24]/30 transition-all transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></svg>
+                            <span>Online Admission Inquiry</span>
+                        </a>
+                        <button onclick="openDirectWhatsApp()" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-[#009245]/25 transition-all transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            <span>Chat on WhatsApp</span>
+                        </button>
+                    </div>
+
+                    <!-- Quick Key Highlights -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-100">
+                        <div>
+                            <p class="font-heading font-extrabold text-xl sm:text-2xl text-[#005b7f]">Balvatika–12</p>
+                            <p class="text-xs text-slate-500 font-medium">Complete K-12 Wing</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-extrabold text-xl sm:text-2xl text-[#009245]">2 Mediums</p>
+                            <p class="text-xs text-slate-500 font-medium">English &amp; Hindi</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-extrabold text-xl sm:text-2xl text-[#f15a24]">100% Focus</p>
+                            <p class="text-xs text-slate-500 font-medium">Discipline &amp; Values</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Image Showcase -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-slate-200">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80" 
+                             onerror="this.src='https://placehold.co/800x650/005b7f/FFFFFF?text=The+Galaxy+School+Campus'"
+                             alt="Students learning at The Galaxy School Pandesara Surat" 
+                             class="w-full h-[350px] sm:h-[430px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#005b7f]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-5 left-5 right-5 text-white">
+                            <span class="inline-block px-3 py-1 rounded-lg bg-[#f9b218] text-slate-900 font-extrabold text-xs mb-2">
+                                Holistic Value-Based Education
+                            </span>
+                            <p class="font-heading font-bold text-lg leading-snug">
+                                Empowering every child with knowledge, discipline, and confidence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Badge Card -->
+                    <div class="hidden sm:flex items-center gap-3.5 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 absolute -bottom-6 -left-6 animate-float">
+                        <div class="w-12 h-12 rounded-xl bg-[#005b7f] text-[#f9b218] flex items-center justify-center">
+                            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase">Academic Excellence</p>
+                            <p class="font-heading font-extrabold text-slate-900 text-base">Nursery to Std. 12th</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. ABOUT US SECTION ==================== -->
+    <section id="about" class="py-16 lg:py-24 bg-[#f8fafc] border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Image Grid -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80"
+                             onerror="this.src='https://placehold.co/400x450/005b7f/FFFFFF?text=Smart+Learning'"
+                             alt="Interactive classroom learning"
+                             class="w-full h-48 sm:h-56 object-cover rounded-2xl shadow-md">
+                        <div class="p-5 rounded-2xl bg-[#005b7f] text-white shadow-md">
+                            <p class="font-heading font-extrabold text-3xl text-[#f9b218]">15+</p>
+                            <p class="text-xs sm:text-sm text-white/90 mt-1 font-medium">Years of Dedicated Educational Excellence in Surat</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-6">
+                        <div class="p-5 rounded-2xl bg-[#009245] text-white shadow-md">
+                            <p class="font-heading font-extrabold text-3xl">100%</p>
+                            <p class="text-xs sm:text-sm text-white/90 mt-1 font-medium">Caring Faculty &amp; Safe Disciplined Campus</p>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80"
+                             onerror="this.src='https://placehold.co/400x450/f15a24/FFFFFF?text=Student+Guidance'"
+                             alt="Teacher mentoring students"
+                             class="w-full h-48 sm:h-56 object-cover rounded-2xl shadow-md">
+                    </div>
+                </div>
+
+                <!-- Right Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#005b7f]/10 text-[#005b7f] font-bold text-xs uppercase tracking-wider">
+                        About The Galaxy School
+                    </div>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 leading-tight">
+                        Nurturing Knowledge, Character &amp; Patriotic Discipline
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Located at <strong>Karmyogi - 2, Pandesara, Surat</strong>, <strong>The Galaxy School (Galaxy Army International School)</strong> is dedicated to providing a balanced blend of modern academic rigor, moral values, and disciplined upbringing. From playful early childhood education in <strong>Nursery &amp; Balvatika</strong> to focused board preparation in <strong>Std. 10th &amp; 12th</strong>, we nurture every student's unique potential.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        With dedicated wings for both <strong>English Medium</strong> and <strong>Hindi Medium</strong> students, our experienced educators ensure personal attention, conceptual clarity, and overall personality development.
+                    </p>
+
+                    <!-- Vision & Mission Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
+                            <div class="w-10 h-10 rounded-xl bg-[#f15a24]/10 text-[#f15a24] flex items-center justify-center mb-3">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Our Mission</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                To deliver accessible, high-quality education that builds strong academic foundations, leadership, and ethical values.
+                            </p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
+                            <div class="w-10 h-10 rounded-xl bg-[#009245]/10 text-[#009245] flex items-center justify-center mb-3">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Our Core Values</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Army-inspired self-discipline, respect for culture, curiosity in science &amp; technology, and compassionate citizenship.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. ACADEMICS & CAMPUS SERVICES ==================== -->
+    <section id="services" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-[#f15a24]/10 text-[#f15a24] font-bold text-xs uppercase tracking-wider mb-3">
+                    Academics &amp; Facilities
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900">
+                    Complete Educational Journey Under One Roof
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Structured curriculum for both <strong>English Medium &amp; Hindi Medium</strong> aligned with Gujarat Board (GSHSEB) standards and modern NEP 2020 pedagogy.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Card 1 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#f9b218] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#f9b218]/20 text-[#d97706] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#f15a24] uppercase tracking-wider">Early Childhood Wing</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Nursery, Balvatika, Jr. &amp; Sr. KG</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Activity-based joyful learning, phonics, storytelling, motor-skill games, and caring Montessori-inspired classrooms for young beginners.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#005b7f] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#005b7f]/10 text-[#005b7f] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#005b7f] uppercase tracking-wider">Foundation &amp; Middle School</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Primary &amp; Secondary (Std. 1 to 10)</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Strong conceptual foundation in Mathematics, Science, Languages, and Social Studies with regular assessments and SSC Board exam readiness.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#009245] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#009245]/10 text-[#009245] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#009245] uppercase tracking-wider">Senior Secondary Wing</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Higher Secondary (Std. 11 &amp; 12)</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Dedicated Commerce, Arts &amp; Science streams with experienced subject specialists, career counseling, and HSC Board exam mentorship.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#f15a24] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#f15a24]/10 text-[#f15a24] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#f15a24] uppercase tracking-wider">Digital &amp; Practical Labs</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Smart Classrooms &amp; Computer Lab</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Audio-visual digital learning, well-equipped Science &amp; Computer laboratories, and a rich library to encourage hands-on curiosity.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#d9232e] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#d9232e]/10 text-[#d9232e] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#d9232e] uppercase tracking-wider">Physical &amp; Cultural Growth</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Sports, PT Drills &amp; Co-Curriculars</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Daily morning drills, yoga, outdoor &amp; indoor sports, annual cultural festivals, elocution, and leadership activities for all students.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="group p-7 rounded-3xl bg-white border border-slate-200 hover:border-[#005b7f] shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-[#005b7f]/10 text-[#005b7f] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#005b7f] uppercase tracking-wider">Safety &amp; Convenience</span>
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mt-1 mb-3">Safe Campus &amp; School Transport</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        CCTV-monitored campus, purified RO drinking water, hygienic facilities, and reliable school transport covering Pandesara &amp; nearby Surat areas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. LIVE NOTICE BOARD SECTION ==================== -->
+    <section id="notices" class="py-16 lg:py-20 bg-[#f8fafc] border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#d9232e]/10 text-[#d9232e] font-bold text-xs uppercase tracking-wider mb-2">
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                        School Notice Board
+                    </span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900">
+                        Latest Announcements &amp; Circulars
+                    </h2>
+                </div>
+                <button onclick="openAdminTab('notices')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:border-[#005b7f] text-slate-700 hover:text-[#005b7f] font-bold text-xs shadow-xs transition self-start sm:self-auto">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    <span>Update Notices (Admin)</span>
+                </button>
+            </div>
+
+            <div id="public-notices-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dynamically rendered from localStorage / default notices -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FILTERABLE SCHOOL GALLERY ==================== -->
+    <section id="gallery" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-[#009245]/10 text-[#009245] font-bold text-xs uppercase tracking-wider mb-2">
+                        Campus Life
+                    </span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900">
+                        Photo Gallery &amp; Events
+                    </h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <div id="gallery-filters" class="flex flex-wrap gap-2">
+                        <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-[#005b7f] text-white shadow-xs transition">All Photos</button>
+                        <button data-filter="Campus" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Campus</button>
+                        <button data-filter="Classrooms" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Classrooms</button>
+                        <button data-filter="Events" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Events</button>
+                        <button data-filter="Sports" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Sports</button>
+                    </div>
+                    <button onclick="openAdminTab('gallery')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#f15a24]/10 hover:bg-[#f15a24] text-[#f15a24] hover:text-white font-bold text-xs sm:text-sm transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+                        <span>Manage Photos</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dynamic Gallery Grid -->
+            <div id="public-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dynamically populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" onclick="closeLightbox(event)" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
+            <button onclick="closeLightbox()" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-slate-900/80 text-white hover:bg-[#d9232e] flex items-center justify-center transition">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+            <img id="lightbox-img" src="" alt="Gallery Preview" class="w-full max-h-[75vh] object-contain bg-slate-900">
+            <div class="p-5 flex items-center justify-between bg-white">
+                <div>
+                    <span id="lightbox-cat" class="text-xs font-bold uppercase tracking-wider text-[#f15a24]">Category</span>
+                    <h4 id="lightbox-title" class="font-heading font-bold text-lg text-slate-900">Photo Title</h4>
+                </div>
+                <span class="text-xs font-semibold text-slate-400">The Galaxy School, Surat</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 8. ADMISSION & CONTACT SECTION ==================== -->
+    <section id="admission" class="py-16 lg:py-24 bg-[#f8fafc] border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-[#f15a24]/10 text-[#f15a24] font-bold text-xs uppercase tracking-wider mb-3">
+                    Admissions 2026–2027
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900">
+                    Online Admission Inquiry &amp; Campus Contact
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Fill out the inquiry form below for Nursery / Balvatika to Class 12th (English or Hindi Medium) or connect instantly via WhatsApp.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                
+                <!-- Left: Admission Form (7 cols) -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl shadow-lg border border-slate-200/80">
+                    <div class="flex items-center gap-3 pb-5 mb-6 border-b border-slate-100">
+                        <div class="w-11 h-11 rounded-2xl bg-[#005b7f] text-white flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-slate-900">Student Admission Form</h3>
+                            <p class="text-xs sm:text-sm text-slate-500">Session 2026–2027 • Quick Response from Admission Desk</p>
+                        </div>
+                    </div>
+
+                    <form id="admission-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="studentName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Student Full Name *</label>
+                                <input type="text" id="studentName" required placeholder="e.g., Aarav Sharma"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] focus:ring-2 focus:ring-[#005b7f]/20 outline-none text-sm transition">
+                            </div>
+                            <div>
+                                <label for="grade" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Seeking Admission For *</label>
+                                <select id="grade" required
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] focus:ring-2 focus:ring-[#005b7f]/20 outline-none text-sm bg-white transition">
+                                    <option value="">-- Select Class / Grade --</option>
+                                    <option value="Nursery / Balvatika">Nursery / Balvatika</option>
+                                    <option value="Junior KG">Junior KG</option>
+                                    <option value="Senior KG">Senior KG</option>
+                                    <option value="Std. 1 to 5 (Primary)">Std. 1 to 5 (Primary)</option>
+                                    <option value="Std. 6 to 8 (Upper Primary)">Std. 6 to 8 (Upper Primary)</option>
+                                    <option value="Std. 9 & 10 (Secondary)">Std. 9 &amp; 10 (Secondary)</option>
+                                    <option value="Std. 11 & 12 (Commerce / Arts / Science)">Std. 11 &amp; 12 (Higher Secondary)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Medium Selection -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Preferred Medium *</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="medium" value="English Medium" checked class="peer sr-only">
+                                    <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-[#005b7f] peer-checked:bg-[#005b7f]/5 text-center font-bold text-sm text-slate-700 peer-checked:text-[#005b7f] transition">
+                                        English Medium
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="medium" value="Hindi Medium" class="peer sr-only">
+                                    <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-[#009245] peer-checked:bg-[#009245]/5 text-center font-bold text-sm text-slate-700 peer-checked:text-[#009245] transition">
+                                        Hindi Medium
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="parentName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Parent / Guardian Name *</label>
+                                <input type="text" id="parentName" required placeholder="e.g., Rajesh Sharma"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] focus:ring-2 focus:ring-[#005b7f]/20 outline-none text-sm transition">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mobile / WhatsApp Number *</label>
+                                <input type="tel" id="phone" required placeholder="e.g., +91 98765 43210"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] focus:ring-2 focus:ring-[#005b7f]/20 outline-none text-sm transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Address / Any Specific Query (Optional)</label>
+                            <textarea id="message" rows="3" placeholder="Write your area in Surat or any question regarding fee structure / transport..."
+                                      class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] focus:ring-2 focus:ring-[#005b7f]/20 outline-none text-sm transition"></textarea>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                            <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Submit Inquiry</span>
+                            </button>
+                            <button type="button" onclick="submitAndSendWhatsApp()" class="w-full py-3.5 px-5 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                <span>Submit &amp; Send on WhatsApp</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Confirmation Box -->
+                    <div id="form-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-full bg-[#009245] text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-heading font-bold text-base text-[#009245]">Admission Inquiry Recorded Successfully!</h4>
+                                <p class="text-sm text-slate-700 mt-1">
+                                    Thank you! Your inquiry has been saved for our admission team. You can also forward it directly to our official WhatsApp (+91 7802017654) for immediate assistance.
+                                </p>
+                                <div class="mt-4 flex flex-wrap gap-3">
+                                    <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer"
+                                       class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow transition">
+                                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                        <span>Send Details via WhatsApp Now</span>
+                                    </a>
+                                    <button type="button" onclick="resetAdmissionForm()" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-700 font-semibold text-xs sm:text-sm hover:bg-slate-50 transition">
+                                        Submit Another Inquiry
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Campus Contact Card & Google Map (5 cols) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="p-7 rounded-3xl bg-[#005b7f] text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute -right-10 -bottom-10 w-40 h-40 rounded-full bg-white/5 pointer-events-none"></div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">School Campus &amp; Contact</h3>
+                        <p class="text-white/80 text-sm mb-6">
+                            Visit our campus for a personal tour and meet our academic counselors.
+                        </p>
+
+                        <div class="space-y-5 text-sm">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-[#f9b218] flex-shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Campus Address</p>
+                                    <p id="contact-address-text" class="text-white/90 mt-0.5 leading-relaxed">
+                                        The Galaxy School (Galaxy Army International School),<br>
+                                        Karmyogi - 2, Pandesara, Surat - 394210,<br>
+                                        Gujarat, India
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-[#f15a24] flex-shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Admission Helpline &amp; WhatsApp</p>
+                                    <a id="contact-phone-link" href="tel:+917802017654" class="text-white/95 hover:text-[#f9b218] font-bold mt-0.5 block transition">
+                                        +91 7802017654
+                                    </a>
+                                    <p class="text-xs text-[#f9b218] mt-0.5">Available on Direct Call &amp; WhatsApp</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-emerald-300 flex-shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Official Email</p>
+                                    <a id="contact-email-link" href="mailto:galaxyarmyschool@gmail.com" class="text-white/95 hover:text-[#f9b218] mt-0.5 block break-all transition">
+                                        galaxyarmyschool@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-sky-300 flex-shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">School Office Hours</p>
+                                    <p class="text-white/85 mt-0.5">Mon – Sat: 8:00 AM to 4:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Google Map Preview + Direct Link -->
+                    <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
+                        <div class="relative w-full h-56 bg-slate-100">
+                            <iframe
+                                title="The Galaxy School Location - Karmyogi 2, Pandesara, Surat"
+                                src="https://www.google.com/maps?q=Karmyogi+2,+Pandesara,+Surat,+Gujarat+394210&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <p class="font-heading font-bold text-sm text-slate-900">Karmyogi - 2, Pandesara</p>
+                                <p class="text-xs text-slate-500">Surat - 394210, Gujarat, India</p>
+                            </div>
+                            <a id="google-map-btn" href="https://maps.app.goo.gl/LuHAiusPkZ2SA3R89" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-xs shadow-sm transition flex-shrink-0">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                                <span>Open in Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. FLOATING WHATSAPP WIDGET ==================== -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+        <!-- Quick WhatsApp Mini Chat Popup -->
+        <div id="wa-popup" class="hidden mb-3 w-72 sm:w-80 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden transition-all">
+            <div class="bg-[#009245] p-4 text-white flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-heading font-bold text-sm leading-tight">Admission Desk</p>
+                        <p id="wa-popup-phone" class="text-[11px] text-white/90">+91 7802017654 • Surat</p>
+                    </div>
+                </div>
+                <button onclick="toggleWhatsAppPopup()" aria-label="Close WhatsApp Chat" class="text-white/80 hover:text-white">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <div class="p-4 bg-slate-50 space-y-3">
+                <div class="bg-white p-3 rounded-xl rounded-tl-none shadow-xs border border-slate-100 text-xs text-slate-700 leading-relaxed">
+                    Namaste! 👋 Welcome to <strong>The Galaxy School</strong> (Pandesara, Surat). How can we help you with <strong>2026–2027 Admissions</strong> (Nursery/Balvatika to Std. 12th)?
+                </div>
+                <div class="space-y-2">
+                    <button onclick="openDirectWhatsApp('Hello! I would like to inquire about 2026-27 Admissions & Fee Structure at The Galaxy School, Pandesara, Surat.')"
+                            class="w-full py-2.5 px-3 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 shadow transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Start WhatsApp Chat
+                    </button>
+                    <a href="#admission" onclick="toggleWhatsAppPopup()"
+                       class="w-full py-2 px-3 rounded-xl bg-white border border-slate-200 hover:border-[#005b7f] text-[#005b7f] font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                        Fill Admission Form
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Button + Tooltip -->
+        <div class="flex items-center gap-2.5 group">
+            <span class="hidden sm:inline-block px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold shadow-lg opacity-95 group-hover:opacity-100 transition">
+                Chat on WhatsApp
+            </span>
+            <button onclick="toggleWhatsAppPopup()" aria-label="Chat with Admission Desk on WhatsApp"
+                    class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#009245] hover:bg-emerald-600 text-white shadow-2xl shadow-[#009245]/40 flex items-center justify-center transition-transform hover:scale-105 focus:outline-none">
+                <span class="absolute inset-0 rounded-full bg-[#009245] animate-ping opacity-25"></span>
+                <svg class="w-8 h-8 relative z-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== 10. CLEAN FOOTER ==================== -->
+    <footer class="bg-slate-900 text-slate-300 pt-14 pb-8 border-t-4 border-[#f15a24]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Brand Col with Inline SVG Logo -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-16 h-14 rounded-xl bg-white p-1 flex items-center justify-center shadow-md flex-shrink-0">
+                            <svg viewBox="0 0 320 250" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M160 112 C110 110, 78 78, 84 26 C132 24, 158 55, 160 112 Z" fill="#d9381e"/>
+                                <path d="M160 112 C136 108, 114 88, 108 46 C132 52, 152 75, 160 112 Z" fill="#ffffff"/>
+                                <path d="M160 112 C210 110, 242 78, 236 26 C188 24, 162 55, 160 112 Z" fill="#f9b218"/>
+                                <path d="M160 112 C184 108, 206 88, 212 46 C188 52, 168 75, 160 112 Z" fill="#ffffff"/>
+                                <path d="M160 112 C122 86, 122 36, 160 4 C198 36, 198 86, 160 112 Z" fill="#f15a24"/>
+                                <path d="M160 92 C145 74, 145 44, 160 26 C175 44, 175 74, 160 92 Z" fill="#ffffff"/>
+                                <path d="M32 135 Q95 122 158 145 L158 168 Q95 152 26 168 Z" fill="#94a3b8"/>
+                                <path d="M288 135 Q225 122 162 145 L162 168 Q225 152 294 168 Z" fill="#94a3b8"/>
+                                <path d="M18 174 Q92 160 140 165 Q160 185 180 165 Q228 160 302 174 C308 176, 308 186, 300 186 Q228 173 182 177 Q160 198 138 177 Q92 173 20 186 C12 186, 12 176, 18 174 Z" fill="#005b7f"/>
+                                <g fill="#009245">
+                                    <path d="M10 202 H62 V211 H22 V217 H62 V238 H10 Z M22 225 V230 H50 V225 Z"/>
+                                    <path d="M84 202 H108 L124 238 H110 L106 229 H86 L82 238 H68 Z M96 210 L90 221 H102 Z"/>
+                                    <path d="M132 202 H145 V228 H172 V238 H132 Z"/>
+                                    <path d="M192 202 H216 L232 238 H218 L214 229 H194 L190 238 H176 Z M204 210 L198 221 H210 Z"/>
+                                    <path d="M236 202 H251 L260 215 L269 202 H284 L268 220 L285 238 H270 L260 225 L250 238 H235 L252 220 Z"/>
+                                    <path d="M286 202 H300 L306 213 L312 202 H320 L312 221 V238 H300 V221 Z"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-extrabold text-white text-base">THE GALAXY SCHOOL</h3>
+                            <p class="text-[11px] text-[#f9b218] font-semibold">Galaxy Army International School</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Committed to academic excellence, moral discipline, and holistic development from Nursery &amp; Balvatika to Class 12th in Pandesara, Surat.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-base mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-[#f9b218] transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-[#f9b218] transition">About Us &amp; Vision</a></li>
+                        <li><a href="#services" class="hover:text-[#f9b218] transition">Academics &amp; Services</a></li>
+                        <li><a href="#notices" class="hover:text-[#f9b218] transition">Notice Board</a></li>
+                        <li><a href="#gallery" class="hover:text-[#f9b218] transition">Campus Gallery</a></li>
+                        <li><a href="#admission" class="hover:text-[#f9b218] transition">Online Admission Form</a></li>
+                    </ul>
+                </div>
+
+                <!-- Academic Wings -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-base mb-4">Academic Wings</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#f15a24]"></span>Pre-Primary (Nursery – Sr. KG)</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#f15a24]"></span>Primary Wing (Std. 1 to 5)</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#f15a24]"></span>Secondary Wing (Std. 6 to 10)</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#f15a24]"></span>Higher Secondary (Std. 11 &amp; 12)</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#009245]"></span>English &amp; Hindi Medium</li>
+                    </ul>
+                </div>
+
+                <!-- Helpline & Connect -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-base mb-4">Admission Helpline</h4>
+                    <div class="space-y-3 text-sm">
+                        <a id="footer-map-link" href="https://maps.app.goo.gl/LuHAiusPkZ2SA3R89" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2.5 hover:text-[#f9b218] transition">
+                            <svg class="w-4 h-4 text-[#f15a24] mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span id="footer-address-text">Karmyogi - 2, Pandesara, Surat - 394210, Gujarat, India</span>
+                        </a>
+                        <a id="footer-phone-link" href="tel:+917802017654" class="flex items-center gap-2.5 hover:text-[#f9b218] transition">
+                            <svg class="w-4 h-4 text-[#f9b218] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span id="footer-phone-text">+91 7802017654</span>
+                        </a>
+                        <a id="footer-email-link" href="mailto:galaxyarmyschool@gmail.com" class="flex items-center gap-2.5 hover:text-[#f9b218] transition break-all">
+                            <svg class="w-4 h-4 text-[#009245] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span id="footer-email-text">galaxyarmyschool@gmail.com</span>
+                        </a>
+                        <div class="pt-2 flex flex-wrap gap-2">
+                            <button onclick="openDirectWhatsApp()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#009245] hover:bg-emerald-600 text-white font-bold text-xs transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                WhatsApp
+                            </button>
+                            <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs border border-slate-700 transition">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                Admin Login
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Row -->
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-400">
+                <p>&copy; 2026 The Galaxy School (Galaxy Army International School), Pandesara, Surat. All Rights Reserved.</p>
+                <p class="text-slate-500">GSHSEB Affiliated • Session 2026–2027</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 11. ADMIN PANEL MODAL (LOGIN + FULL CMS) ==================== -->
+    <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+        <div class="bg-white w-full max-w-4xl rounded-3xl shadow-2xl border border-slate-200 overflow-hidden my-auto">
+            
+            <!-- Modal Header -->
+            <div class="bg-[#005b7f] text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center text-[#f9b218]">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg leading-tight">School Admin Control Panel</h3>
+                        <p class="text-xs text-white/80">The Galaxy School, Pandesara, Surat</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="admin-logout-btn" onclick="logoutAdmin()" class="hidden px-3 py-1.5 rounded-lg bg-[#d9232e] hover:bg-red-700 text-white font-bold text-xs transition">
+                        Logout
+                    </button>
+                    <button onclick="closeAdminModal()" aria-label="Close Admin Modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- VIEW A: ADMIN LOGIN FORM -->
+            <div id="admin-login-view" class="p-6 sm:p-10 max-w-md mx-auto">
+                <div class="text-center mb-6">
+                    <span class="inline-block px-3 py-1 rounded-full bg-[#f15a24]/10 text-[#f15a24] font-bold text-xs uppercase tracking-wider mb-2">
+                        Authorized Access Only
+                    </span>
+                    <h4 class="font-heading font-extrabold text-2xl text-slate-900">Admin Login</h4>
+                    <p class="text-xs text-slate-500 mt-1">Sign in to manage Notices, Photo Gallery, Website Content &amp; Student Enquiries.</p>
+                </div>
+
+                <form id="admin-login-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Admin Username</label>
+                        <input type="text" id="admin-username" required placeholder="Enter admin username"
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Password</label>
+                        <input type="password" id="admin-password" required placeholder="Enter password"
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#005b7f] outline-none text-sm">
+                    </div>
+                    <p id="admin-login-error" class="hidden text-xs font-bold text-[#d9232e] bg-red-50 p-2.5 rounded-lg border border-red-200">
+                        Invalid username or password. Please try again.
+                    </p>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-sm shadow-md transition">
+                        Login to Dashboard
+                    </button>
+                </form>
+            </div>
+
+            <!-- VIEW B: LOGGED-IN ADMIN DASHBOARD -->
+            <div id="admin-dashboard-view" class="hidden">
+                <!-- Navigation Tabs -->
+                <div class="bg-slate-100 px-4 sm:px-6 pt-3 border-b border-slate-200 flex flex-wrap gap-2">
+                    <button onclick="switchAdminTab('notices')" id="tab-btn-notices" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm bg-white text-[#005b7f] border-t border-x border-slate-200 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-[#d9232e]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                        <span>Notice Board</span>
+                    </button>
+                    <button onclick="switchAdminTab('gallery')" id="tab-btn-gallery" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-[#009245]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                        <span>Gallery Manager</span>
+                    </button>
+                    <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-[#f15a24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                        <span>Site &amp; Contact</span>
+                    </button>
+                    <button onclick="switchAdminTab('enquiries')" id="tab-btn-enquiries" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-[#005b7f]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <span>Enquiries (<span id="enquiry-count-badge">0</span>)</span>
+                    </button>
+                    <button onclick="switchAdminTab('cloud')" id="tab-btn-cloud" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-[#009245]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                        <span>Cloud Sync</span>
+                    </button>
+                </div>
+
+                <!-- Dashboard Body -->
+                <div class="p-5 sm:p-6 max-h-[75vh] overflow-y-auto space-y-6">
+
+                    <!-- Toast Feedback Banner -->
+                    <div id="admin-toast" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-[#009245] font-bold text-xs sm:text-sm flex items-center gap-2">
+                        <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span id="admin-toast-text">Changes saved successfully!</span>
+                    </div>
+
+                    <!-- TAB 1: NOTICE BOARD MANAGER (ADD / EDIT / DELETE) -->
+                    <div id="admin-panel-notices" class="admin-tab-panel space-y-6">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 id="notice-form-heading" class="font-heading font-bold text-base text-slate-900">Post New School Notice</h4>
+                                <button type="button" id="cancel-notice-edit-btn" onclick="cancelNoticeEdit()" class="hidden text-xs font-bold text-[#d9232e] hover:underline">
+                                    Cancel Edit
+                                </button>
+                            </div>
+                            <form id="admin-notice-form" class="space-y-4">
+                                <input type="hidden" id="edit-notice-id" value="">
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <div class="sm:col-span-2">
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Notice Title *</label>
+                                        <input type="text" id="notice-title" required placeholder="e.g., Admissions Open for 2026–27 Session"
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Category Tag *</label>
+                                        <select id="notice-tag" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                            <option value="Admission">Admission</option>
+                                            <option value="Exam">Exam</option>
+                                            <option value="Event">Event</option>
+                                            <option value="Holiday">Holiday</option>
+                                            <option value="Important">Important</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Date *</label>
+                                        <input type="text" id="notice-date" required placeholder="e.g., 15 Dec 2026"
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                    </div>
+                                    <div class="sm:col-span-2">
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Notice Description *</label>
+                                        <input type="text" id="notice-desc" required placeholder="Write short details for parents & students..."
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                    </div>
+                                </div>
+                                <button type="submit" id="notice-submit-btn" class="px-5 py-2.5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-xs sm:text-sm shadow transition">
+                                    Publish Notice
+                                </button>
+                            </form>
+                        </div>
+
+                        <div>
+                            <h4 class="font-heading font-bold text-base text-slate-900 mb-3">Active School Notices (Edit or Delete)</h4>
+                            <div id="admin-notices-list" class="space-y-3">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: GALLERY MANAGER -->
+                    <div id="admin-panel-gallery" class="admin-tab-panel hidden space-y-6">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                            <h4 class="font-heading font-bold text-base text-slate-900 mb-4">Add New Photo to School Gallery</h4>
+                            <form id="admin-gallery-form" class="space-y-4">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Photo Title / Caption *</label>
+                                        <input type="text" id="gal-title" required placeholder="e.g., Annual Science Exhibition 2026"
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Category *</label>
+                                        <select id="gal-category" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                            <option value="Campus">Campus</option>
+                                            <option value="Classrooms">Classrooms</option>
+                                            <option value="Events">Events</option>
+                                            <option value="Sports">Sports</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">Upload Image File (Mobile / PC)</label>
+                                        <input type="file" id="gal-file" accept="image/*"
+                                               class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1">OR Paste Image URL</label>
+                                        <input type="url" id="gal-url" placeholder="https://example.com/school-photo.jpg"
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-[#005b7f]">
+                                    </div>
+                                </div>
+                                <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow transition">
+                                    Add Photo to Gallery
+                                </button>
+                            </form>
+                        </div>
+
+                        <div>
+                            <h4 class="font-heading font-bold text-base text-slate-900 mb-3">Current Gallery Photos</h4>
+                            <div id="admin-gallery-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: SITE & CONTACT SETTINGS -->
+                    <div id="admin-panel-settings" class="admin-tab-panel hidden space-y-5">
+                        <form id="admin-settings-form" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+                            <h4 class="font-heading font-bold text-base text-slate-900">Update Hero Banner &amp; School Contact Details</h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Admission Banner Tag</label>
+                                    <input type="text" id="set-admission-badge" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Mobile &amp; WhatsApp Number</label>
+                                    <input type="text" id="set-phone" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Official Email ID</label>
+                                    <input type="email" id="set-email" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Google Map Link</label>
+                                    <input type="url" id="set-map-url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">Campus Address</label>
+                                <input type="text" id="set-address" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                            </div>
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#f15a24] hover:bg-[#d9232e] text-white font-bold text-xs sm:text-sm shadow transition">
+                                Save Website Settings
+                            </button>
+                        </form>
+
+                        <!-- Update Admin Credentials Form -->
+                        <form id="admin-credentials-form" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+                            <h4 class="font-heading font-bold text-base text-slate-900">Update Admin Login Credentials</h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">New Admin Username</label>
+                                    <input type="text" id="set-admin-user" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">New Admin Password</label>
+                                    <input type="password" id="set-admin-pass" required placeholder="Enter new password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                                </div>
+                            </div>
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-xs sm:text-sm shadow transition">
+                                Update Admin Password
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- TAB 4: ADMISSION ENQUIRIES INBOX -->
+                    <div id="admin-panel-enquiries" class="admin-tab-panel hidden space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-heading font-bold text-base text-slate-900">Student Admission Inquiries</h4>
+                            <button onclick="clearAllEnquiries()" class="text-xs font-bold text-[#d9232e] hover:underline">Clear All</button>
+                        </div>
+                        <div id="admin-enquiries-list" class="space-y-3">
+                            <!-- Rendered dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- TAB 5: FIREBASE REAL-TIME CLOUD SYNC -->
+                    <div id="admin-panel-cloud" class="admin-tab-panel hidden space-y-5">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div>
+                                    <h4 class="font-heading font-bold text-base text-slate-900">Live Cross-Device Cloud Sync (Firebase Firestore)</h4>
+                                    <p class="text-xs text-slate-600 mt-0.5">Connect your free Firebase project so Notices, Gallery Photos, Settings &amp; Enquiries sync live across all visitors on GitHub Pages.</p>
+                                </div>
+                                <span id="cloud-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 self-start">
+                                    <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                                    Local Mode Only
+                                </span>
+                            </div>
+
+                            <form id="firebase-config-form" class="space-y-3">
+                                <label class="block text-xs font-bold text-slate-700">Paste Firebase Config Object or JSON (from Firebase Project Settings)</label>
+                                <textarea id="firebase-config-input" rows="5" placeholder='{
+  "apiKey": "AIzaSy...",
+  "authDomain": "galaxy-school.firebaseapp.com",
+  "projectId": "galaxy-school",
+  "storageBucket": "galaxy-school.appspot.com",
+  "messagingSenderId": "123456789",
+  "appId": "1:123456789:web:abcdef"
+}' class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-mono text-xs outline-none focus:border-[#005b7f]"></textarea>
+
+                                <div class="flex flex-wrap items-center gap-3">
+                                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow transition">
+                                        Connect &amp; Sync Cloud
+                                    </button>
+                                    <button type="button" onclick="pushLocalToCloud()" class="px-4 py-2.5 rounded-xl bg-[#005b7f] hover:bg-[#004561] text-white font-bold text-xs sm:text-sm shadow transition">
+                                        Upload Current Data to Cloud
+                                    </button>
+                                    <button type="button" onclick="disconnectFirebaseCloud()" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-red-50 text-[#d9232e] font-bold text-xs transition">
+                                        Disconnect
+                                    </button>
+                                </div>
+                            </form>
+
+                            <div class="p-3.5 rounded-xl bg-white border border-slate-200 text-xs text-slate-600 space-y-1">
+                                <p class="font-bold text-slate-800">Quick Setup Guide for GitHub Pages:</p>
+                                <p>1. Go to <strong>console.firebase.google.com</strong> &rarr; Create Project &rarr; <strong>Firestore Database</strong> (Start in test mode).</p>
+                                <p>2. Project Settings &rarr; Add Web App (<strong>&lt;/&gt;</strong>) &rarr; Copy <code>firebaseConfig</code> &amp; paste above.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Firebase SDK (Compat v10 for Single-File Real-Time Firestore Sync) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+    <!-- ==================== 12. SELF-CONTAINED JAVASCRIPT ==================== -->
+    <script>
+        // Default School Configuration & Persistent State
+        const DEFAULT_SETTINGS = {
+            admissionBadge: "Admissions Open for Academic Session 2026–2027",
+            phone: "+91 7802017654",
+            whatsappDigits: "917802017654",
+            email: "galaxyarmyschool@gmail.com",
+            address: "Karmyogi - 2, Pandesara, Surat - 394210, Gujarat, India",
+            mapUrl: "https://maps.app.goo.gl/LuHAiusPkZ2SA3R89"
+        };
+
+        const DEFAULT_NOTICES = [
+            {
+                id: "n1",
+                title: "Admissions Open for Session 2026–2027 (Nursery to Std. 12th)",
+                tag: "Admission",
+                date: "15 Dec 2026",
+                desc: "Registration forms are available online and at the school office for English & Hindi Medium."
+            },
+            {
+                id: "n2",
+                title: "Annual Sports Meet & Cultural Celebration 2026",
+                tag: "Event",
+                date: "22 Dec 2026",
+                desc: "All parents are cordially invited to encourage our young athletes and cultural performers at the school ground."
+            },
+            {
+                id: "n3",
+                title: "Pre-Board Practice Assessment Schedule for Std. 10th & 12th",
+                tag: "Exam",
+                date: "05 Jan 2027",
+                desc: "Detailed timetable and hall tickets for GSHSEB Board practice examinations have been issued to students."
+            }
+        ];
+
+        const DEFAULT_GALLERY = [
+            {
+                id: "g1",
+                title: "Main Academic Campus Building",
+                category: "Campus",
+                url: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: "g2",
+                title: "Interactive Smart Classroom Session",
+                category: "Classrooms",
+                url: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: "g3",
+                title: "Annual Day & Cultural Celebration",
+                category: "Events",
+                url: "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: "g4",
+                title: "Morning Discipline Drill & Sports Ground",
+                category: "Sports",
+                url: "https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: "g5",
+                title: "Balvatika & Kindergarten Activity Zone",
+                category: "Classrooms",
+                url: "https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: "g6",
+                title: "Science Exhibition & Student Projects",
+                category: "Events",
+                url: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+            }
+        ];
+
+        let schoolSettings = JSON.parse(localStorage.getItem('galaxy_settings_v3')) || { ...DEFAULT_SETTINGS };
+        let schoolNotices = JSON.parse(localStorage.getItem('galaxy_notices_v3')) || [...DEFAULT_NOTICES];
+        let schoolGallery = JSON.parse(localStorage.getItem('galaxy_gallery_v3')) || [...DEFAULT_GALLERY];
+        let admissionEnquiries = JSON.parse(localStorage.getItem('galaxy_enquiries_v3')) || [];
+        let adminCredentials = JSON.parse(localStorage.getItem('galaxy_admin_creds_v3')) || { username: 'admin', password: 'galaxy123' };
+        let isAdminLoggedIn = sessionStorage.getItem('galaxy_admin_auth') === 'true';
+        let activeGalleryFilter = 'all';
+
+        // Firebase Cloud Sync State
+        let savedFirebaseConfig = JSON.parse(localStorage.getItem('galaxy_firebase_config_v3')) || null;
+        let firestoreDb = null;
+        let isCloudConnected = false;
+        let isApplyingRemoteSnapshot = false;
+
+        function updateCloudStatusBadge(connected, labelText) {
+            const badge = document.getElementById('cloud-status-badge');
+            if (!badge) return;
+            if (connected) {
+                badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-[#009245] self-start';
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-[#009245] animate-ping"></span>${labelText || 'Live Cloud Synced'}`;
+            } else {
+                badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 self-start';
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span>${labelText || 'Local Mode Only'}`;
+            }
+        }
+
+        function initFirebaseSync(configObj) {
+            if (!configObj || !configObj.apiKey || !configObj.projectId || typeof firebase === 'undefined') {
+                updateCloudStatusBadge(false, 'Local Mode Only');
+                return;
+            }
+            try {
+                if (!firebase.apps.length) {
+                    firebase.initializeApp(configObj);
+                } else {
+                    firebase.app().delete().then(() => firebase.initializeApp(configObj));
+                }
+                setTimeout(() => {
+                    firestoreDb = firebase.firestore();
+                    isCloudConnected = true;
+                    updateCloudStatusBadge(true, 'Live Cloud Synced');
+
+                    // Listen to real-time updates across all devices
+                    firestoreDb.collection('galaxy_school_cms').doc('site_data').onSnapshot((doc) => {
+                        if (!doc.exists) return;
+                        const data = doc.data();
+                        isApplyingRemoteSnapshot = true;
+                        if (data.settings) {
+                            schoolSettings = { ...DEFAULT_SETTINGS, ...data.settings };
+                            localStorage.setItem('galaxy_settings_v3', JSON.stringify(schoolSettings));
+                            applySettingsToDOM();
+                        }
+                        if (Array.isArray(data.notices)) {
+                            schoolNotices = data.notices;
+                            localStorage.setItem('galaxy_notices_v3', JSON.stringify(schoolNotices));
+                            renderNotices();
+                        }
+                        if (Array.isArray(data.gallery)) {
+                            schoolGallery = data.gallery;
+                            localStorage.setItem('galaxy_gallery_v3', JSON.stringify(schoolGallery));
+                            renderGallery();
+                        }
+                        if (Array.isArray(data.enquiries)) {
+                            admissionEnquiries = data.enquiries;
+                            localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
+                            renderEnquiries();
+                        }
+                        if (data.adminCredentials && data.adminCredentials.username && data.adminCredentials.password) {
+                            adminCredentials = data.adminCredentials;
+                            localStorage.setItem('galaxy_admin_creds_v3', JSON.stringify(adminCredentials));
+                        }
+                        isApplyingRemoteSnapshot = false;
+                    }, (err) => {
+                        console.warn('Firestore sync warning:', err);
+                        updateCloudStatusBadge(false, 'Check Firestore Rules');
+                    });
+                }, 150);
+            } catch (err) {
+                console.error('Firebase init error:', err);
+                isCloudConnected = false;
+                updateCloudStatusBadge(false, 'Invalid Firebase Config');
+            }
+        }
+
+        function pushLocalToCloud(silent = false) {
+            if (!firestoreDb || !isCloudConnected || isApplyingRemoteSnapshot) return;
+            firestoreDb.collection('galaxy_school_cms').doc('site_data').set({
+                settings: schoolSettings,
+                notices: schoolNotices,
+                gallery: schoolGallery,
+                enquiries: admissionEnquiries,
+                adminCredentials: adminCredentials,
+                updatedAt: new Date().toISOString()
+            }, { merge: true }).then(() => {
+                if (!silent) showAdminToast('All data synced to live cloud across all devices!');
+            }).catch((err) => {
+                console.error('Cloud save failed:', err);
+                if (!silent) showAdminToast('Cloud sync error. Ensure Firestore is in Test Mode.');
+            });
+        }
+
+        // Save Helpers (LocalStorage + Automatic Cloud Sync)
+        function saveAllData() {
+            localStorage.setItem('galaxy_settings_v3', JSON.stringify(schoolSettings));
+            localStorage.setItem('galaxy_notices_v3', JSON.stringify(schoolNotices));
+            localStorage.setItem('galaxy_gallery_v3', JSON.stringify(schoolGallery));
+            localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
+            pushLocalToCloud(true);
+        }
+
+        // Apply Settings to DOM
+        function applySettingsToDOM() {
+            const digits = schoolSettings.phone.replace(/\D/g, '') || '917802017654';
+            schoolSettings.whatsappDigits = digits.length === 10 ? '91' + digits : digits;
+
+            document.getElementById('top-phone-text').innerText = schoolSettings.phone;
+            document.getElementById('top-phone-link').href = `tel:${schoolSettings.phone.replace(/\s+/g, '')}`;
+            document.getElementById('top-email-text').innerText = schoolSettings.email;
+            document.getElementById('top-email-link').href = `mailto:${schoolSettings.email}`;
+
+            document.getElementById('hero-admission-badge').innerHTML = `
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                ${escapeHTML(schoolSettings.admissionBadge)}
+            `;
+
+            document.getElementById('contact-phone-link').innerText = schoolSettings.phone;
+            document.getElementById('contact-phone-link').href = `tel:${schoolSettings.phone.replace(/\s+/g, '')}`;
+            document.getElementById('contact-email-link').innerText = schoolSettings.email;
+            document.getElementById('contact-email-link').href = `mailto:${schoolSettings.email}`;
+            document.getElementById('contact-address-text').innerHTML = `The Galaxy School (Galaxy Army International School),<br>${escapeHTML(schoolSettings.address)}`;
+            document.getElementById('google-map-btn').href = schoolSettings.mapUrl;
+
+            document.getElementById('wa-popup-phone').innerText = `${schoolSettings.phone} • Surat`;
+            document.getElementById('footer-phone-text').innerText = schoolSettings.phone;
+            document.getElementById('footer-phone-link').href = `tel:${schoolSettings.phone.replace(/\s+/g, '')}`;
+            document.getElementById('footer-email-text').innerText = schoolSettings.email;
+            document.getElementById('footer-email-link').href = `mailto:${schoolSettings.email}`;
+            document.getElementById('footer-address-text').innerText = schoolSettings.address;
+            document.getElementById('footer-map-link').href = schoolSettings.mapUrl;
+        }
+
+        // Escape HTML Utility
+        function escapeHTML(str) {
+            return String(str || '').replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        // Render Notices (Top Ticker + Notice Board Cards + Admin List)
+        function renderNotices() {
+            const tickerEl = document.getElementById('top-notice-ticker');
+            const gridEl = document.getElementById('public-notices-grid');
+            const adminListEl = document.getElementById('admin-notices-list');
+
+            // Top Ticker
+            const tickerItems = schoolNotices.map(n => `<span class="mx-6">• <strong>[${escapeHTML(n.tag)}]</strong> ${escapeHTML(n.title)} (${escapeHTML(n.date)})</span>`).join('');
+            tickerEl.innerHTML = tickerItems + tickerItems;
+
+            // Public Notice Board Grid
+            const tagColors = {
+                'Admission': 'bg-[#009245]/10 text-[#009245]',
+                'Exam': 'bg-[#d9232e]/10 text-[#d9232e]',
+                'Event': 'bg-[#f15a24]/10 text-[#f15a24]',
+                'Holiday': 'bg-[#f9b218]/20 text-amber-800',
+                'Important': 'bg-[#005b7f]/10 text-[#005b7f]'
+            };
+
+            gridEl.innerHTML = schoolNotices.map(n => `
+                <div class="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-extrabold ${tagColors[n.tag] || 'bg-slate-100 text-slate-700'}">
+                                ${escapeHTML(n.tag)}
+                            </span>
+                            <span class="inline-flex items-center gap-1 text-xs font-semibold text-slate-400">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                                ${escapeHTML(n.date)}
+                            </span>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900 leading-snug mb-2">${escapeHTML(n.title)}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">${escapeHTML(n.desc)}</p>
+                    </div>
+                    <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="font-bold text-[#005b7f]">The Galaxy School</span>
+                        <a href="#admission" class="font-bold text-[#f15a24] hover:underline">Inquire Now &rarr;</a>
+                    </div>
+                </div>
+            `).join('');
+
+            // Admin Notices List
+            adminListEl.innerHTML = schoolNotices.length ? schoolNotices.map(n => `
+                <div class="p-4 rounded-2xl bg-white border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#005b7f]/10 text-[#005b7f]">${escapeHTML(n.tag)}</span>
+                            <span class="text-xs text-slate-400 font-medium">${escapeHTML(n.date)}</span>
+                        </div>
+                        <p class="font-heading font-bold text-sm text-slate-900 mt-1">${escapeHTML(n.title)}</p>
+                        <p class="text-xs text-slate-600 mt-0.5">${escapeHTML(n.desc)}</p>
+                    </div>
+                    <div class="flex items-center gap-2 flex-shrink-0">
+                        <button onclick="startEditNotice('${n.id}')" class="px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold text-xs border border-amber-200 transition">
+                            Edit
+                        </button>
+                        <button onclick="deleteNotice('${n.id}')" class="px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-[#d9232e] font-bold text-xs border border-red-200 transition">
+                            Delete
+                        </button>
+                    </div>
+                </div>
+            `).join('') : '<p class="text-sm text-slate-500">No notices posted yet.</p>';
+        }
+
+        // Render Gallery (Public Grid + Admin List)
+        function renderGallery() {
+            const publicGrid = document.getElementById('public-gallery-grid');
+            const adminList = document.getElementById('admin-gallery-list');
+
+            const filtered = activeGalleryFilter === 'all'
+                ? schoolGallery
+                : schoolGallery.filter(item => item.category === activeGalleryFilter);
+
+            publicGrid.innerHTML = filtered.map(item => `
+                <div onclick="openLightbox('${escapeHTML(item.url)}', '${escapeHTML(item.category)}', '${escapeHTML(item.title)}')"
+                     class="group relative rounded-3xl overflow-hidden shadow-md border border-slate-200/80 cursor-pointer bg-slate-100">
+                    <img src="${escapeHTML(item.url)}"
+                         onerror="this.src='https://placehold.co/800x600/005b7f/FFFFFF?text=The+Galaxy+School'"
+                         alt="${escapeHTML(item.title)}"
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-block w-fit px-2.5 py-0.5 rounded-md bg-[#f9b218] text-slate-900 font-extrabold text-[11px] uppercase mb-1.5">
+                            ${escapeHTML(item.category)}
+                        </span>
+                        <h4 class="font-heading font-bold text-white text-base leading-snug">${escapeHTML(item.title)}</h4>
+                    </div>
+                </div>
+            `).join('');
+
+            adminList.innerHTML = schoolGallery.map(item => `
+                <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs flex flex-col">
+                    <img src="${escapeHTML(item.url)}"
+                         onerror="this.src='https://placehold.co/400x300/005b7f/FFFFFF?text=School+Photo'"
+                         class="w-full h-32 object-cover">
+                    <div class="p-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] font-bold uppercase text-[#f15a24]">${escapeHTML(item.category)}</span>
+                            <p class="font-bold text-xs text-slate-900 line-clamp-1">${escapeHTML(item.title)}</p>
+                        </div>
+                        <button onclick="deleteGalleryPhoto('${item.id}')" class="mt-2.5 w-full py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-[#d9232e] font-bold text-xs border border-red-200 transition">
+                            Delete Photo
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render Enquiries in Admin Panel
+        function renderEnquiries() {
+            const listEl = document.getElementById('admin-enquiries-list');
+            const badgeEl = document.getElementById('enquiry-count-badge');
+            badgeEl.innerText = admissionEnquiries.length;
+
+            if (!admissionEnquiries.length) {
+                listEl.innerHTML = '<div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center text-sm text-slate-500">No student admission inquiries submitted yet.</div>';
+                return;
+            }
+
+            listEl.innerHTML = admissionEnquiries.map(enq => {
+                const replyText = `Namaste ${enq.parentName}! Thank you for inquiring at The Galaxy School (Pandesara, Surat) for ${enq.studentName} (${enq.grade} - ${enq.medium}). How can we assist you further?`;
+                const waReplyUrl = `https://wa.me/${enq.phone.replace(/\D/g, '')}?text=${encodeURIComponent(replyText)}`;
+                return `
+                    <div class="p-4 rounded-2xl bg-white border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="font-heading font-bold text-sm text-slate-900">${escapeHTML(enq.studentName)}</span>
+                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#005b7f]/10 text-[#005b7f]">${escapeHTML(enq.grade)}</span>
+                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#009245]/10 text-[#009245]">${escapeHTML(enq.medium)}</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Parent: <strong>${escapeHTML(enq.parentName)}</strong> &bull; Phone: <strong>${escapeHTML(enq.phone)}</strong></p>
+                            ${enq.message ? `<p class="text-xs text-slate-500 italic">"${escapeHTML(enq.message)}"</p>` : ''}
+                            <p class="text-[11px] text-slate-400">Submitted: ${escapeHTML(enq.date)}</p>
+                        </div>
+                        <div class="flex items-center gap-2 flex-shrink-0">
+                            <a href="${waReplyUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-[#009245] hover:bg-emerald-700 text-white font-bold text-xs transition">
+                                WhatsApp Reply
+                            </a>
+                            <button onclick="deleteEnquiry('${enq.id}')" class="px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-[#d9232e] font-bold text-xs border border-red-200 transition">
+                                Delete
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Gallery Filter Clicks
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-[#005b7f]', 'text-white');
+                    b.classList.add('bg-slate-100', 'text-slate-700');
+                });
+                btn.classList.remove('bg-slate-100', 'text-slate-700');
+                btn.classList.add('bg-[#005b7f]', 'text-white');
+                activeGalleryFilter = btn.getAttribute('data-filter');
+                renderGallery();
+            });
+        });
+
+        // Lightbox Controls
+        function openLightbox(url, category, title) {
+            document.getElementById('lightbox-img').src = url;
+            document.getElementById('lightbox-cat').innerText = category;
+            document.getElementById('lightbox-title').innerText = title;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox(event) {
+            if (!event || event.target.id === 'lightbox-modal') {
+                document.getElementById('lightbox-modal').classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Mobile Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuOpenIcon = document.getElementById('menu-open-icon');
+        const menuCloseIcon = document.getElementById('menu-close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            menuOpenIcon.classList.toggle('hidden', isHidden);
+            menuCloseIcon.classList.toggle('hidden', !isHidden);
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuOpenIcon.classList.remove('hidden');
+                menuCloseIcon.classList.add('hidden');
+            });
+        });
+
+        // WhatsApp Integration Helpers
+        function buildWhatsAppUrl(messageText) {
+            return `https://wa.me/${schoolSettings.whatsappDigits}?text=${encodeURIComponent(messageText)}`;
+        }
+
+        function openDirectWhatsApp(customMessage) {
+            const defaultMsg = customMessage || "Hello The Galaxy School (Karmyogi - 2, Pandesara, Surat), I would like to inquire about Admissions for Academic Session 2026–2027 (Nursery/Balvatika to Class 12th).";
+            window.open(buildWhatsAppUrl(defaultMsg), '_blank', 'noopener,noreferrer');
+        }
+
+        function toggleWhatsAppPopup() {
+            document.getElementById('wa-popup').classList.toggle('hidden');
+        }
+
+        // Admission Form Handling
+        const admissionForm = document.getElementById('admission-form');
+        const confirmationBox = document.getElementById('form-confirmation');
+        const whatsappConfirmLink = document.getElementById('whatsapp-confirm-link');
+
+        function captureAdmissionData() {
+            const studentName = document.getElementById('studentName').value.trim();
+            const grade = document.getElementById('grade').value;
+            const mediumEl = document.querySelector('input[name="medium"]:checked');
+            const medium = mediumEl ? mediumEl.value : 'English Medium';
+            const parentName = document.getElementById('parentName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const entry = {
+                id: 'enq_' + Date.now(),
+                studentName,
+                grade,
+                medium,
+                parentName,
+                phone,
+                message,
+                date: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })
+            };
+
+            admissionEnquiries.unshift(entry);
+            saveAllData();
+            renderEnquiries();
+
+            let text = `*New Admission Inquiry (2026–2027)*\n`;
+            text += `*The Galaxy School, Pandesara, Surat*\n\n`;
+            text += `• *Student Name:* ${studentName}\n`;
+            text += `• *Grade/Class:* ${grade}\n`;
+            text += `• *Medium:* ${medium}\n`;
+            text += `• *Parent Name:* ${parentName}\n`;
+            text += `• *Contact No.:* ${phone}\n`;
+            if (message) text += `• *Query:* ${message}\n`;
+
+            return buildWhatsAppUrl(text);
+        }
+
+        admissionForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const waUrl = captureAdmissionData();
+            whatsappConfirmLink.href = waUrl;
+            confirmationBox.classList.remove('hidden');
+            confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        function submitAndSendWhatsApp() {
+            if (!admissionForm.checkValidity()) {
+                admissionForm.reportValidity();
+                return;
+            }
+            const waUrl = captureAdmissionData();
+            whatsappConfirmLink.href = waUrl;
+            confirmationBox.classList.remove('hidden');
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        function resetAdmissionForm() {
+            admissionForm.reset();
+            confirmationBox.classList.add('hidden');
+        }
+
+        // ==================== ADMIN PANEL FUNCTIONS ====================
+        function showAdminToast(msg) {
+            const toast = document.getElementById('admin-toast');
+            document.getElementById('admin-toast-text').innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        function updateAdminAuthUI() {
+            const loginView = document.getElementById('admin-login-view');
+            const dashView = document.getElementById('admin-dashboard-view');
+            const logoutBtn = document.getElementById('admin-logout-btn');
+            const navLabel = document.getElementById('nav-admin-label');
+
+            if (isAdminLoggedIn) {
+                loginView.classList.add('hidden');
+                dashView.classList.remove('hidden');
+                logoutBtn.classList.remove('hidden');
+                navLabel.innerText = 'Admin Panel';
+                // Populate settings fields
+                document.getElementById('set-admission-badge').value = schoolSettings.admissionBadge;
+                document.getElementById('set-phone').value = schoolSettings.phone;
+                document.getElementById('set-email').value = schoolSettings.email;
+                document.getElementById('set-address').value = schoolSettings.address;
+                document.getElementById('set-map-url').value = schoolSettings.mapUrl;
+                document.getElementById('set-admin-user').value = adminCredentials.username;
+                document.getElementById('set-admin-pass').value = '';
+                if (savedFirebaseConfig) {
+                    document.getElementById('firebase-config-input').value = JSON.stringify(savedFirebaseConfig, null, 2);
+                }
+            } else {
+                loginView.classList.remove('hidden');
+                dashView.classList.add('hidden');
+                logoutBtn.classList.add('hidden');
+                navLabel.innerText = 'Admin Login';
+            }
+        }
+
+        function openAdminModal() {
+            updateAdminAuthUI();
+            document.getElementById('admin-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openAdminTab(tabName) {
+            openAdminModal();
+            if (isAdminLoggedIn) {
+                switchAdminTab(tabName);
+            }
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('admin-login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const user = document.getElementById('admin-username').value.trim();
+            const pass = document.getElementById('admin-password').value.trim();
+            const errEl = document.getElementById('admin-login-error');
+
+            if (user === adminCredentials.username && pass === adminCredentials.password) {
+                isAdminLoggedIn = true;
+                sessionStorage.setItem('galaxy_admin_auth', 'true');
+                errEl.classList.add('hidden');
+                this.reset();
+                updateAdminAuthUI();
+            } else {
+                errEl.classList.remove('hidden');
+            }
+        });
+
+        function logoutAdmin() {
+            isAdminLoggedIn = false;
+            sessionStorage.removeItem('galaxy_admin_auth');
+            updateAdminAuthUI();
+        }
+
+        function switchAdminTab(tabName) {
+            document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.admin-tab-btn').forEach(b => {
+                b.classList.remove('bg-white', 'text-[#005b7f]', 'border-t', 'border-x', 'border-slate-200');
+                b.classList.add('text-slate-600');
+            });
+
+            document.getElementById('admin-panel-' + tabName).classList.remove('hidden');
+            const activeBtn = document.getElementById('tab-btn-' + tabName);
+            activeBtn.classList.add('bg-white', 'text-[#005b7f]', 'border-t', 'border-x', 'border-slate-200');
+            activeBtn.classList.remove('text-slate-600');
+        }
+
+        // Notice CRUD (Add, Edit, Delete)
+        document.getElementById('admin-notice-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const editId = document.getElementById('edit-notice-id').value;
+            const title = document.getElementById('notice-title').value.trim();
+            const tag = document.getElementById('notice-tag').value;
+            const date = document.getElementById('notice-date').value.trim();
+            const desc = document.getElementById('notice-desc').value.trim();
+
+            if (editId) {
+                const idx = schoolNotices.findIndex(n => n.id === editId);
+                if (idx !== -1) {
+                    schoolNotices[idx] = { id: editId, title, tag, date, desc };
+                    showAdminToast('Notice updated successfully!');
+                }
+                cancelNoticeEdit();
+            } else {
+                schoolNotices.unshift({
+                    id: 'n_' + Date.now(),
+                    title,
+                    tag,
+                    date,
+                    desc
+                });
+                this.reset();
+                showAdminToast('New notice published live!');
+            }
+
+            saveAllData();
+            renderNotices();
+        });
+
+        function startEditNotice(id) {
+            const notice = schoolNotices.find(n => n.id === id);
+            if (!notice) return;
+            document.getElementById('edit-notice-id').value = notice.id;
+            document.getElementById('notice-title').value = notice.title;
+            document.getElementById('notice-tag').value = notice.tag;
+            document.getElementById('notice-date').value = notice.date;
+            document.getElementById('notice-desc').value = notice.desc;
+
+            document.getElementById('notice-form-heading').innerText = 'Edit School Notice';
+            document.getElementById('notice-submit-btn').innerText = 'Update Notice';
+            document.getElementById('cancel-notice-edit-btn').classList.remove('hidden');
+        }
+
+        function cancelNoticeEdit() {
+            document.getElementById('edit-notice-id').value = '';
+            document.getElementById('admin-notice-form').reset();
+            document.getElementById('notice-form-heading').innerText = 'Post New School Notice';
+            document.getElementById('notice-submit-btn').innerText = 'Publish Notice';
+            document.getElementById('cancel-notice-edit-btn').classList.add('hidden');
+        }
+
+        function deleteNotice(id) {
+            schoolNotices = schoolNotices.filter(n => n.id !== id);
+            saveAllData();
+            renderNotices();
+            showAdminToast('Notice deleted.');
+        }
+
+        // Gallery CRUD (File Upload + URL + Delete)
+        document.getElementById('admin-gallery-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const title = document.getElementById('gal-title').value.trim();
+            const category = document.getElementById('gal-category').value;
+            const fileInput = document.getElementById('gal-file');
+            const urlInput = document.getElementById('gal-url').value.trim();
+
+            const addPhotoEntry = (imgSrc) => {
+                schoolGallery.unshift({
+                    id: 'g_' + Date.now(),
+                    title,
+                    category,
+                    url: imgSrc
+                });
+                saveAllData();
+                renderGallery();
+                document.getElementById('admin-gallery-form').reset();
+                showAdminToast('New photo added to School Gallery!');
+            };
+
+            if (fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    // Compress uploaded image automatically so it syncs cleanly to Firestore Cloud
+                    const img = new Image();
+                    img.onload = function() {
+                        const canvas = document.createElement('canvas');
+                        const maxWidth = 900;
+                        const scale = img.width > maxWidth ? maxWidth / img.width : 1;
+                        canvas.width = Math.round(img.width * scale);
+                        canvas.height = Math.round(img.height * scale);
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                        const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.72);
+                        addPhotoEntry(compressedDataUrl);
+                    };
+                    img.src = evt.target.result;
+                };
+                reader.readAsDataURL(fileInput.files[0]);
+            } else if (urlInput) {
+                addPhotoEntry(urlInput);
+            } else {
+                showAdminToast('Please select an image file or paste an Image URL.');
+            }
+        });
+
+        function deleteGalleryPhoto(id) {
+            schoolGallery = schoolGallery.filter(g => g.id !== id);
+            saveAllData();
+            renderGallery();
+            showAdminToast('Photo removed from gallery.');
+        }
+
+        // Site & Contact Settings Save
+        document.getElementById('admin-settings-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            schoolSettings.admissionBadge = document.getElementById('set-admission-badge').value.trim() || DEFAULT_SETTINGS.admissionBadge;
+            schoolSettings.phone = document.getElementById('set-phone').value.trim() || DEFAULT_SETTINGS.phone;
+            schoolSettings.email = document.getElementById('set-email').value.trim() || DEFAULT_SETTINGS.email;
+            schoolSettings.address = document.getElementById('set-address').value.trim() || DEFAULT_SETTINGS.address;
+            schoolSettings.mapUrl = document.getElementById('set-map-url').value.trim() || DEFAULT_SETTINGS.mapUrl;
+
+            saveAllData();
+            applySettingsToDOM();
+            showAdminToast('Website & Contact details updated live!');
+        });
+
+        // Update Admin Username & Password
+        document.getElementById('admin-credentials-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const newUser = document.getElementById('set-admin-user').value.trim();
+            const newPass = document.getElementById('set-admin-pass').value.trim();
+            if (!newUser || !newPass) return;
+
+            adminCredentials = { username: newUser, password: newPass };
+            localStorage.setItem('galaxy_admin_creds_v3', JSON.stringify(adminCredentials));
+            document.getElementById('set-admin-pass').value = '';
+            pushLocalToCloud(true);
+            showAdminToast('Admin username & password updated successfully!');
+        });
+
+        // Parse & Connect Firebase Config JSON or JS Object
+        document.getElementById('firebase-config-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const raw = document.getElementById('firebase-config-input').value.trim();
+            if (!raw) return;
+
+            try {
+                // Support both pure JSON and JS object snippet copied from Firebase Console
+                const match = raw.match(/\{[\s\S]*\}/);
+                if (!match) throw new Error('No config object found');
+                const normalizedJson = match[0]
+                    .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
+                    .replace(/'/g, '"')
+                    .replace(/,\s*\}/g, '}');
+                const parsedConfig = JSON.parse(normalizedJson);
+
+                if (!parsedConfig.apiKey || !parsedConfig.projectId) {
+                    throw new Error('Missing apiKey or projectId');
+                }
+
+                savedFirebaseConfig = parsedConfig;
+                localStorage.setItem('galaxy_firebase_config_v3', JSON.stringify(parsedConfig));
+                initFirebaseSync(parsedConfig);
+                setTimeout(() => pushLocalToCloud(false), 500);
+            } catch (err) {
+                showAdminToast('Invalid Firebase Config format. Paste the full { apiKey: ..., projectId: ... } block.');
+            }
+        });
+
+        function disconnectFirebaseCloud() {
+            localStorage.removeItem('galaxy_firebase_config_v3');
+            savedFirebaseConfig = null;
+            firestoreDb = null;
+            isCloudConnected = false;
+            document.getElementById('firebase-config-input').value = '';
+            updateCloudStatusBadge(false, 'Disconnected (Local Mode)');
+            showAdminToast('Cloud sync disconnected.');
+        }
+
+        // Enquiries Delete
+        function deleteEnquiry(id) {
+            admissionEnquiries = admissionEnquiries.filter(e => e.id !== id);
+            saveAllData();
+            renderEnquiries();
+            showAdminToast('Enquiry deleted.');
+        }
+
+        function clearAllEnquiries() {
+            admissionEnquiries = [];
+            saveAllData();
+            renderEnquiries();
+            showAdminToast('All enquiries cleared.');
+        }
+
+        // Escape Key closes modals
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeLightbox();
+                closeAdminModal();
+            }
+        });
+
+        // Initialize Page
+        document.addEventListener('DOMContentLoaded', () => {
+            applySettingsToDOM();
+            renderNotices();
+            renderGallery();
+            renderEnquiries();
+            updateAdminAuthUI();
+            if (savedFirebaseConfig) {
+                initFirebaseSync(savedFirebaseConfig);
+            }
+        });
+    </script>
+</body>
+</html>
