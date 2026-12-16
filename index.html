@@ -1413,11 +1413,6 @@
                             localStorage.setItem('galaxy_gallery_v3', JSON.stringify(schoolGallery));
                             renderGallery();
                         }
-                        if (Array.isArray(data.enquiries)) {
-                            admissionEnquiries = data.enquiries;
-                            localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
-                            renderEnquiries();
-                        }
                         if (data.adminCredentials && data.adminCredentials.username && data.adminCredentials.password) {
                             adminCredentials = data.adminCredentials;
                             localStorage.setItem('galaxy_admin_creds_v3', JSON.stringify(adminCredentials));
@@ -1426,6 +1421,31 @@
                     }, (err) => {
                         console.warn('Firestore sync warning:', err);
                         updateCloudStatusBadge(false, 'Check Firestore Rules');
+                    });
+
+                    // Real-time listener for 'enquiries' collection in Firestore
+                    firestoreDb.collection('enquiries').onSnapshot((snapshot) => {
+                        const cloudEnquiries = [];
+                        snapshot.forEach((doc) => {
+                            const d = doc.data();
+                            cloudEnquiries.push({
+                                id: doc.id,
+                                studentName: d.studentName || '',
+                                grade: d.grade || '',
+                                medium: d.medium || 'English Medium',
+                                parentName: d.parentName || '',
+                                phone: d.phone || '',
+                                message: d.message || '',
+                                rawDate: d.date || '',
+                                date: d.date ? new Date(d.date).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }) : ''
+                            });
+                        });
+                        cloudEnquiries.sort((a, b) => (b.rawDate || '').localeCompare(a.rawDate || ''));
+                        admissionEnquiries = cloudEnquiries;
+                        localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
+                        renderEnquiries();
+                    }, (err) => {
+                        console.warn('Enquiries collection sync warning:', err);
                     });
                 }, 150);
             } catch (err) {
@@ -1710,10 +1730,29 @@
             document.getElementById('wa-popup').classList.toggle('hidden');
         }
 
-        // Admission Form Handling
+        // ==================== UPDATED ADMISSION FORM HANDLING ====================
         const admissionForm = document.getElementById('admission-form');
         const confirmationBox = document.getElementById('form-confirmation');
         const whatsappConfirmLink = document.getElementById('whatsapp-confirm-link');
+
+        // Securely write to 'enquiries' collection in Firestore
+        async function submitEnquiryToFirestore(studentName, grade, medium, parentName, phone, message) {
+          if (!isCloudConnected) return;
+          try {
+            await firestoreDb.collection("enquiries").add({
+              studentName,
+              grade,
+              medium,
+              parentName,
+              phone,
+              message,
+              date: new Date().toISOString()
+            });
+            console.log("Enquiry saved in Firestore collection!");
+          } catch (error) {
+            console.error("Error writing document to Firestore: ", error);
+          }
+        }
 
         function captureAdmissionData() {
             const studentName = document.getElementById('studentName').value.trim();
@@ -1735,9 +1774,14 @@
                 date: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })
             };
 
-            admissionEnquiries.unshift(entry);
-            saveAllData();
-            renderEnquiries();
+            // Save to Firestore directly, or use local storage as fallback
+            if (isCloudConnected) {
+                submitEnquiryToFirestore(studentName, grade, medium, parentName, phone, message);
+            } else {
+                admissionEnquiries.unshift(entry);
+                localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
+                renderEnquiries();
+            }
 
             let text = `*New Admission Inquiry (2026–2027)*\n`;
             text += `*The Galaxy School, Pandesara, Surat*\n\n`;
@@ -2051,15 +2095,25 @@
 
         // Enquiries Delete
         function deleteEnquiry(id) {
+            if (isCloudConnected && firestoreDb && !String(id).startsWith('enq_')) {
+                firestoreDb.collection('enquiries').doc(id).delete().catch(err => console.error('Delete enquiry error:', err));
+            }
             admissionEnquiries = admissionEnquiries.filter(e => e.id !== id);
-            saveAllData();
+            localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
             renderEnquiries();
             showAdminToast('Enquiry deleted.');
         }
 
         function clearAllEnquiries() {
+            if (isCloudConnected && firestoreDb) {
+                admissionEnquiries.forEach(e => {
+                    if (!String(e.id).startsWith('enq_')) {
+                        firestoreDb.collection('enquiries').doc(e.id).delete().catch(() => {});
+                    }
+                });
+            }
             admissionEnquiries = [];
-            saveAllData();
+            localStorage.setItem('galaxy_enquiries_v3', JSON.stringify(admissionEnquiries));
             renderEnquiries();
             showAdminToast('All enquiries cleared.');
         }
